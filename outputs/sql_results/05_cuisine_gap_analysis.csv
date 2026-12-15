@@ -1,0 +1,51 @@
+locality,cuisine,city_restaurants,city_votes,restaurants_in_area
+JM Road,Biryani,543,1257444,0
+Parvati,Biryani,543,1257444,1
+Dhankawadi,Mughlai,431,1115578,1
+FC Road,Mughlai,431,1115578,1
+Parvati,Mughlai,431,1115578,0
+Sadashiv Peth,Mughlai,431,1115578,1
+Senapati Bapat Road,Mughlai,431,1115578,1
+Wadgaon Sheri,Mughlai,431,1115578,1
+Akurdi,Pizza,309,638645,1
+Deccan Gymkhana,Pizza,309,638645,0
+Dhankawadi,Pizza,309,638645,1
+Dhole Patil Road,Pizza,309,638645,1
+FC Road,Pizza,309,638645,1
+Parvati,Pizza,309,638645,0
+Pashan,Pizza,309,638645,1
+Yerawada,Pizza,309,638645,0
+Dhankawadi,Italian,366,632220,0
+Dhole Patil Road,Italian,366,632220,1
+JM Road,Italian,366,632220,1
+Nigdi,Italian,366,632220,1
+Parvati,Italian,366,632220,0
+Sadashiv Peth,Italian,366,632220,1
+Satara Road,Italian,366,632220,1
+Yerawada,Italian,366,632220,0
+Akurdi,Burger,211,613632,1
+Balewadi,Burger,211,613632,1
+Deccan Gymkhana,Burger,211,613632,0
+Dhole Patil Road,Burger,211,613632,0
+Mundhwa,Burger,211,613632,1
+Narhe,Burger,211,613632,1
+Nigdi,Burger,211,613632,1
+Parvati,Burger,211,613632,0
+Pashan,Burger,211,613632,1
+Pimple Nilakh,Burger,211,613632,0
+Sadashiv Peth,Burger,211,613632,1
+Satara Road,Burger,211,613632,1
+Warje,Burger,211,613632,1
+Yerawada,Burger,211,613632,0
+Salunkhe Vihar Road,Street Food,488,594595,1
+Senapati Bapat Road,Street Food,488,594595,1
+Bavdhan,South Indian,327,528150,0
+Mundhwa,South Indian,327,528150,1
+Pashan,South Indian,327,528150,1
+Ravet,South Indian,327,528150,1
+Salunkhe Vihar Road,South Indian,327,528150,0
+Yerawada,South Indian,327,528150,1
+Bavdhan,Maharashtrian,368,461576,1
+Dhole Patil Road,Maharashtrian,368,461576,1
+Kalyani Nagar,Maharashtrian,368,461576,0
+Magarpatta,Maharashtrian,368,461576,1

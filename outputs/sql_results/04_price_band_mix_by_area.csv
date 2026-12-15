@@ -1,0 +1,270 @@
+locality,price_band,restaurants,pct_of_area
+Akurdi,Mid,16,42.1
+Akurdi,Budget,15,39.5
+Akurdi,Premium,6,15.8
+Akurdi,Fine Dining,1,2.6
+Aundh,Mid,54,45.0
+Aundh,Budget,34,28.3
+Aundh,Premium,24,20.0
+Aundh,Fine Dining,8,6.7
+Balewadi,Mid,15,37.5
+Balewadi,Budget,14,35.0
+Balewadi,Premium,7,17.5
+Balewadi,Fine Dining,4,10.0
+Baner,Mid,79,37.3
+Baner,Budget,65,30.7
+Baner,Premium,36,17.0
+Baner,Fine Dining,32,15.1
+Bavdhan,Mid,31,41.9
+Bavdhan,Budget,19,25.7
+Bavdhan,Fine Dining,14,18.9
+Bavdhan,Premium,10,13.5
+Bhosari,Budget,34,45.3
+Bhosari,Mid,26,34.7
+Bhosari,Premium,13,17.3
+Bhosari,Fine Dining,2,2.7
+Bibvewadi,Mid,31,44.9
+Bibvewadi,Budget,30,43.5
+Bibvewadi,Premium,8,11.6
+Budhwar Peth,Budget,11,57.9
+Budhwar Peth,Mid,5,26.3
+Budhwar Peth,Premium,3,15.8
+Bund Garden Road,Fine Dining,16,69.6
+Bund Garden Road,Premium,4,17.4
+Bund Garden Road,Budget,2,8.7
+Bund Garden Road,Mid,1,4.3
+Camp Area,Mid,38,42.2
+Camp Area,Budget,32,35.6
+Camp Area,Premium,17,18.9
+Camp Area,Fine Dining,3,3.3
+Chakan,Mid,6,50.0
+Chakan,Budget,4,33.3
+Chakan,Fine Dining,1,8.3
+Chakan,Premium,1,8.3
+Chandan Nagar,Mid,10,43.5
+Chandan Nagar,Budget,9,39.1
+Chandan Nagar,Premium,3,13.0
+Chandan Nagar,Fine Dining,1,4.3
+Chinchwad,Mid,46,40.7
+Chinchwad,Budget,43,38.1
+Chinchwad,Premium,18,15.9
+Chinchwad,Fine Dining,6,5.3
+Dange Chowk,Budget,6,40.0
+Dange Chowk,Mid,6,40.0
+Dange Chowk,Premium,2,13.3
+Dange Chowk,Fine Dining,1,6.7
+Deccan Gymkhana,Premium,12,33.3
+Deccan Gymkhana,Mid,10,27.8
+Deccan Gymkhana,Budget,9,25.0
+Deccan Gymkhana,Fine Dining,5,13.9
+Dehu Road,Budget,5,50.0
+Dehu Road,Premium,3,30.0
+Dehu Road,Mid,2,20.0
+Dhankawadi,Budget,18,51.4
+Dhankawadi,Mid,17,48.6
+Dhanori,Mid,12,46.2
+Dhanori,Budget,7,26.9
+Dhanori,Premium,6,23.1
+Dhanori,Fine Dining,1,3.8
+Dhole Patil Road,Budget,11,31.4
+Dhole Patil Road,Mid,10,28.6
+Dhole Patil Road,Premium,10,28.6
+Dhole Patil Road,Fine Dining,4,11.4
+East Street,Budget,8,42.1
+East Street,Premium,5,26.3
+East Street,Mid,4,21.1
+East Street,Fine Dining,2,10.5
+Erandwane,Mid,32,43.8
+Erandwane,Budget,23,31.5
+Erandwane,Premium,15,20.5
+Erandwane,Fine Dining,3,4.1
+FC Road,Mid,20,37.0
+FC Road,Premium,14,25.9
+FC Road,Budget,12,22.2
+FC Road,Fine Dining,8,14.8
+Fatima Nagar,Budget,7,53.8
+Fatima Nagar,Mid,6,46.2
+Hadapsar,Mid,88,44.4
+Hadapsar,Budget,76,38.4
+Hadapsar,Premium,24,12.1
+Hadapsar,Fine Dining,10,5.1
+Hinjawadi,Mid,109,47.6
+Hinjawadi,Budget,61,26.6
+Hinjawadi,Fine Dining,31,13.5
+Hinjawadi,Premium,28,12.2
+JM Road,Mid,18,60.0
+JM Road,Budget,5,16.7
+JM Road,Premium,5,16.7
+JM Road,Fine Dining,2,6.7
+Kalyani Nagar,Mid,40,48.8
+Kalyani Nagar,Premium,20,24.4
+Kalyani Nagar,Budget,13,15.9
+Kalyani Nagar,Fine Dining,9,11.0
+Karve Nagar,Mid,45,48.9
+Karve Nagar,Budget,35,38.0
+Karve Nagar,Premium,10,10.9
+Karve Nagar,Fine Dining,2,2.2
+Katraj,Mid,50,51.5
+Katraj,Budget,39,40.2
+Katraj,Premium,8,8.2
+Khadki,Budget,8,57.1
+Khadki,Premium,4,28.6
+Khadki,Mid,2,14.3
+Kharadi,Mid,84,44.9
+Kharadi,Budget,57,30.5
+Kharadi,Premium,29,15.5
+Kharadi,Fine Dining,17,9.1
+Kondhwa,Mid,46,43.4
+Kondhwa,Budget,39,36.8
+Kondhwa,Premium,15,14.2
+Kondhwa,Fine Dining,6,5.7
+Koregaon Park,Mid,32,29.6
+Koregaon Park,Fine Dining,29,26.9
+Koregaon Park,Budget,25,23.1
+Koregaon Park,Premium,22,20.4
+Kothrud,Mid,109,42.9
+Kothrud,Budget,94,37.0
+Kothrud,Premium,38,15.0
+Kothrud,Fine Dining,13,5.1
+Law College Road,Mid,4,33.3
+Law College Road,Budget,3,25.0
+Law College Road,Premium,3,25.0
+Law College Road,Fine Dining,2,16.7
+Lohegaon,Mid,29,56.9
+Lohegaon,Budget,14,27.5
+Lohegaon,Premium,8,15.7
+MG Road,Mid,8,57.1
+MG Road,Budget,4,28.6
+MG Road,Fine Dining,1,7.1
+MG Road,Premium,1,7.1
+Magarpatta,Mid,41,49.4
+Magarpatta,Budget,23,27.7
+Magarpatta,Premium,13,15.7
+Magarpatta,Fine Dining,6,7.2
+Model Colony,Mid,10,50.0
+Model Colony,Premium,5,25.0
+Model Colony,Budget,4,20.0
+Model Colony,Fine Dining,1,5.0
+Mundhwa,Fine Dining,19,43.2
+Mundhwa,Mid,13,29.5
+Mundhwa,Budget,10,22.7
+Mundhwa,Premium,2,4.5
+Nagar Road,Fine Dining,10,100.0
+Narhe,Budget,21,52.5
+Narhe,Mid,15,37.5
+Narhe,Premium,4,10.0
+Nibm Road,Mid,43,57.3
+Nibm Road,Budget,22,29.3
+Nibm Road,Premium,8,10.7
+Nibm Road,Fine Dining,2,2.7
+Nigdi,Budget,29,43.9
+Nigdi,Mid,26,39.4
+Nigdi,Premium,11,16.7
+Old Mumbai-pune Highway,Mid,8,44.4
+Old Mumbai-pune Highway,Budget,4,22.2
+Old Mumbai-pune Highway,Fine Dining,3,16.7
+Old Mumbai-pune Highway,Premium,3,16.7
+Parvati,Budget,20,55.6
+Parvati,Mid,15,41.7
+Parvati,Premium,1,2.8
+Pashan,Mid,16,47.1
+Pashan,Budget,12,35.3
+Pashan,Premium,4,11.8
+Pashan,Fine Dining,2,5.9
+Pimple Gurav,Budget,28,50.9
+Pimple Gurav,Mid,21,38.2
+Pimple Gurav,Premium,5,9.1
+Pimple Gurav,Fine Dining,1,1.8
+Pimple Nilakh,Mid,22,46.8
+Pimple Nilakh,Budget,15,31.9
+Pimple Nilakh,Premium,9,19.1
+Pimple Nilakh,Fine Dining,1,2.1
+Pimple Saudagar,Mid,69,50.4
+Pimple Saudagar,Budget,39,28.5
+Pimple Saudagar,Premium,25,18.2
+Pimple Saudagar,Fine Dining,4,2.9
+Pimpri,Budget,41,42.3
+Pimpri,Mid,38,39.2
+Pimpri,Premium,13,13.4
+Pimpri,Fine Dining,5,5.2
+Pune-solapur Road,Budget,6,54.5
+Pune-solapur Road,Mid,4,36.4
+Pune-solapur Road,Fine Dining,1,9.1
+Rasta Peth,Budget,13,59.1
+Rasta Peth,Mid,5,22.7
+Rasta Peth,Fine Dining,2,9.1
+Rasta Peth,Premium,2,9.1
+Ravet,Mid,27,49.1
+Ravet,Budget,16,29.1
+Ravet,Premium,7,12.7
+Ravet,Fine Dining,5,9.1
+Sadashiv Peth,Budget,30,50.8
+Sadashiv Peth,Mid,27,45.8
+Sadashiv Peth,Premium,2,3.4
+Salunkhe Vihar Road,Mid,28,63.6
+Salunkhe Vihar Road,Budget,9,20.5
+Salunkhe Vihar Road,Premium,7,15.9
+Satara Road,Mid,19,52.8
+Satara Road,Budget,11,30.6
+Satara Road,Premium,6,16.7
+Senapati Bapat Road,Mid,15,38.5
+Senapati Bapat Road,Budget,12,30.8
+Senapati Bapat Road,Fine Dining,8,20.5
+Senapati Bapat Road,Premium,4,10.3
+Shaniwar Peth,Mid,6,50.0
+Shaniwar Peth,Budget,5,41.7
+Shaniwar Peth,Premium,1,8.3
+Shivaji Nagar,Premium,15,30.0
+Shivaji Nagar,Budget,13,26.0
+Shivaji Nagar,Mid,12,24.0
+Shivaji Nagar,Fine Dining,10,20.0
+Shivane,Mid,6,54.5
+Shivane,Budget,4,36.4
+Shivane,Premium,1,9.1
+Shukrawar Peth,Budget,6,40.0
+Shukrawar Peth,Premium,4,26.7
+Shukrawar Peth,Mid,3,20.0
+Shukrawar Peth,Fine Dining,2,13.3
+Sinhgad Road,Mid,62,44.3
+Sinhgad Road,Budget,60,42.9
+Sinhgad Road,Premium,18,12.9
+Swargate,Mid,8,47.1
+Swargate,Budget,6,35.3
+Swargate,Premium,2,11.8
+Swargate,Fine Dining,1,5.9
+Talegaon,Budget,6,60.0
+Talegaon,Fine Dining,3,30.0
+Talegaon,Premium,1,10.0
+Tilak Road,Budget,8,53.3
+Tilak Road,Mid,5,33.3
+Tilak Road,Fine Dining,1,6.7
+Tilak Road,Premium,1,6.7
+Viman Nagar,Mid,107,44.0
+Viman Nagar,Budget,64,26.3
+Viman Nagar,Premium,38,15.6
+Viman Nagar,Fine Dining,34,14.0
+Vishrantwadi,Budget,15,62.5
+Vishrantwadi,Mid,8,33.3
+Vishrantwadi,Premium,1,4.2
+Wadgaon Sheri,Mid,41,51.9
+Wadgaon Sheri,Budget,36,45.6
+Wadgaon Sheri,Premium,2,2.5
+Wagholi,Mid,39,48.1
+Wagholi,Budget,27,33.3
+Wagholi,Premium,13,16.0
+Wagholi,Fine Dining,2,2.5
+Wakad,Mid,101,46.1
+Wakad,Budget,71,32.4
+Wakad,Premium,32,14.6
+Wakad,Fine Dining,15,6.8
+Wanowrie,Mid,37,56.9
+Wanowrie,Budget,18,27.7
+Wanowrie,Premium,10,15.4
+Warje,Mid,17,50.0
+Warje,Budget,12,35.3
+Warje,Premium,4,11.8
+Warje,Fine Dining,1,2.9
+Yerawada,Mid,11,33.3
+Yerawada,Budget,10,30.3
+Yerawada,Fine Dining,9,27.3
+Yerawada,Premium,3,9.1

@@ -1,0 +1,14 @@
+DATA QUALITY REPORT
+============================================================
+[1] Loaded /home/claude/Restaurant-Location-Intelligence-Pune/data/raw/zomato_outlet_final.csv
+    raw shape: 5,433 rows x 11 columns
+[2] Column mapping detected: {'name': 'rest_name', 'locality': 'loc', 'cuisines': 'cuisine', 'cost': 'cost', 'rating': ['dine_rating', 'delivery_rating'], 'votes': ['dine_reviews', 'delivery_reviews'], 'link': 'link'}
+[3] No city column - assuming the whole file is already Pune.
+[4] Standardised text: collapsed hidden line breaks in names; locality = last part of the text before/after commas; merged spelling variants ['Hinjewadi', 'Kondhawa', 'Yerwada', 'Camp'].
+[5] Dropped 0 rows missing name / locality / cuisines.
+    Kept 604 unrated/new restaurants (rating left blank so it does not distort averages).
+[6] Set 0 impossible costs and 0 impossible ratings to blank.
+[7] Removed 503 duplicate listings (same link; kept the one with most votes). Outlets of the same chain in one area are kept - they are real competitors.
+[7b] Scope filter: removed 156 rows (58 in excluded places ['Lonavala', 'Khandala', 'Lavasa', 'Pune'], 98 in localities with < 10 outlets).
+[8] Created restaurant_id, price_band, primary_cuisine, n_cuisines.
+[9] Exploded cuisines: 4,774 restaurants -> 13,312 restaurant-cuisine rows, 90 distinct cuisines, 74 localities.

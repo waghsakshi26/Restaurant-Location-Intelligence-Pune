@@ -1,0 +1,42 @@
+cuisine,restaurants,avg_rating,total_votes
+North Indian,1797,3.7,3388526
+Fast Food,1351,3.62,2312072
+Chinese,1258,3.64,2305406
+Beverages,986,3.65,1322108
+Desserts,960,3.76,922539
+Bakery,569,3.6,154780
+Biryani,543,3.71,1257444
+Street Food,488,3.63,594595
+Mughlai,431,3.71,1115578
+Maharashtrian,368,3.67,461576
+Italian,366,3.84,632220
+Continental,348,3.77,357690
+Ice Cream,328,3.86,167858
+South Indian,327,3.62,528150
+Pizza,309,3.67,638645
+Sandwich,265,3.51,384274
+Cafe,238,3.58,198079
+Burger,211,3.66,613632
+Seafood,187,3.81,303160
+Asian,185,3.97,256297
+Rolls,142,3.68,326753
+Salad,130,3.77,291524
+Finger Food,122,3.64,314792
+Kebab,112,3.73,188574
+Healthy Food,100,3.67,222246
+Malwani,98,3.63,137727
+Thai,91,3.95,137034
+Mithai,83,3.82,52629
+Wraps,76,3.91,423248
+Mexican,75,3.91,82187
+Tea,73,3.63,20589
+American,62,3.68,91290
+Momos,59,3.8,166819
+Lebanese,54,3.63,138911
+European,52,4.12,59480
+Coffee,45,3.8,28898
+Bar Food,42,3.82,31667
+Modern Indian,38,4.03,24793
+Hyderabadi,35,3.55,47603
+Bengali,24,3.65,37290
+Japanese,21,4.12,38268
